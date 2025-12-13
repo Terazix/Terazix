@@ -148,8 +148,7 @@ Looking for **internship opportunities** in game development!
 ---
 
 <div align="center">
-  
-  <br/><br/>
+
   
   <sub>⚡ "Code, Create, Play" ⚡</sub>
 </div>
