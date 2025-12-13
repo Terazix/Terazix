@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://ton-site.com" target="_blank">
+  <a href="https://terazix.github.io" target="_blank">
     <img src="https://img.shields.io/badge/🌐_Portfolio-Visit_Site-7c3aed?style=for-the-badge" alt="Portfolio"/>
   </a>
   <a href="mailto:eric.nunes0610@gmail.com">
@@ -146,7 +146,7 @@
 
 Looking for **internship opportunities** in game development!
 
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-Visit-7c3aed?style=for-the-badge)](https://ton-site.com)
+[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-Visit-7c3aed?style=for-the-badge)](https://terazix.github.io)
 [![Email](https://img.shields.io/badge/📧_Email-eric.nunes0610@gmail.com-a855f7?style=for-the-badge)](mailto:eric.nunes0610@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Eric_Nunes-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/nuneseric)
 [![GitHub](https://img.shields.io/badge/GitHub-Terazix-181717?style=for-the-badge&logo=github)](https://github.com/Terazix)
