@@ -20,30 +20,6 @@
   </a>
 </p>
 
----
-
-## 👨‍💻 About Me
-
-```csharp
-public class GameProgrammer : Developer
-{
-    public string Name = "Eric Nunes";
-    public string Alias = "Terazix";
-    public string Role = "Game Programmer";
-    
-    public string[] Specializations = 
-    {
-        "Gameplay Programming",
-        "AI Systems",
-        "Procedural Generation",
-        "Game Systems Architecture"
-    };
-    
-    public string CurrentFocus = "Searching for internship opportunities";
-    public string[] Interests = { "Combat Systems", "AI Behavior Trees", "ECS Architecture" };
-}
-```
-
 </div>
 
 ---
@@ -115,19 +91,6 @@ public class GameProgrammer : Developer
 </td>
 </tr>
 </table>
-
-### Advanced Techniques
-
-```cpp
-// ECS Architecture (Unity DOTS)
-struct PlayerComponent : IComponentData { float Speed; }
-
-// Behavior Trees (Unreal/Unity)
-BehaviorTree → Selector → Sequence → Action
-
-// Procedural Generation
-GenerateDungeon(seed, size) → BSP Algorithm → Room Placement → Corridor Connection
-```
 
 </div>
 
