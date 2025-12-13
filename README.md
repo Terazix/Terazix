@@ -131,12 +131,10 @@
 
 ---
 
-## 🎓 Education & Experience
+## 🎓 Diplome
 
-**🎮 Game Programming Student** | École de Jeux Vidéo
-- Specialized in Gameplay & AI Programming
-- Focus on Unreal Engine 5 & Unity
-- Team projects and Game Jams experience
+**🎮 Bachelor programmation informatique option Jeux vidéo** | Gaming Campus - Lyon
+
 
 ---
 
