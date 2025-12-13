@@ -121,17 +121,6 @@
 
 </div>
 
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Terazix&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Terazix&layout=compact&langs_count=8&theme=tokyonight"/>
-</div>
-
----
-
 ## 🎓 Education & Experience
 
 **🎮 Game Programming Student** | École de Jeux Vidéo
@@ -159,7 +148,6 @@ Looking for **internship opportunities** in game development!
 ---
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Terazix&color=7c3aed&style=for-the-badge&label=Profile+Views" alt="Profile views"/>
   
   <br/><br/>
   
