@@ -94,59 +94,6 @@
 
 </div>
 
----
-
-## 🚀 Featured Projects
-
-<table>
-<tr>
-<td width="50%">
-
-### 🏰 AlbDof - MMORPG Prototype
-**Tech Stack:** Unity, C#, Inventory Systems
-- Complete combat system (melee, weapons, spells)
-- Crafting & harvesting mechanics
-- Boss/Mob AI with behavior patterns
-- **Role:** Systems Programmer
-
-</td>
-<td width="50%">
-
-### 🌑 Dungeon Darkness
-**Tech Stack:** Unity, C#, Procedural Generation
-- Real-time 3D dungeon crawler
-- Procedural level generation
-- Dynamic combat system with state machines
-- **Role:** Gameplay & Procedural Developer
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### 🎯 FPS Prototype
-**Tech Stack:** Unity, C#
-- First-person shooter mechanics
-- Weapon system with multiple types
-- Enemy AI with pathfinding
-- **Role:** FPS Mechanics Developer
-
-</td>
-<td width="50%">
-
-### 🎲 Rugby Match AI
-**Tech Stack:** C++, SFML, AI
-- Autonomous AI player
-- Optimal strategy calculation
-- No human interaction required
-- **Role:** AI Developer
-
-</td>
-</tr>
-</table>
-
----
-
 ## 📚 Additional Skills
 
 <div align="center">
