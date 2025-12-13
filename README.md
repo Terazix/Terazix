@@ -31,7 +31,7 @@
 
 <table>
 <tr>
-<td width="50%" valign="top" align="center">
+<td width="50%" valign="top">
 
 ### 🎮 Développement de Jeux
 
@@ -45,7 +45,7 @@
 - ![Blueprint](https://img.shields.io/badge/Blueprint-0E1128?style=flat-square&logo=unrealengine&logoColor=white) **Blueprints** - Intermédiaire
 
 </td>
-<td width="50%" valign="top" align="center">
+<td width="50%" valign="top">
 
 ### 🛠️ Outils de Développement
 
