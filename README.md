@@ -138,7 +138,7 @@
 
 ---
 
-## 📫 Let's Connect!
+## 📫 Mes Info 
 
 <div align="center">
 
@@ -149,7 +149,6 @@ Looking for **internship opportunities** in game development!
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Eric_Nunes-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/nuneseric)
 [![GitHub](https://img.shields.io/badge/GitHub-Terazix-181717?style=for-the-badge&logo=github)](https://github.com/Terazix)
 
-**Phone:** +33 6 11 60 36 98 | **Location:** Bourg-en-Bresse, France
 
 </div>
 
