@@ -49,7 +49,7 @@
 
 ### 🛠️ Outils de Développement
 
-**IDEs & Éditeurs**
+**IDE & Éditeurs**
 - ![Rider](https://img.shields.io/badge/JetBrains_Rider-000000?style=flat-square&logo=rider&logoColor=white) JetBrains Rider
 - ![VS](https://img.shields.io/badge/Visual_Studio-5C2D91?style=flat-square&logo=visualstudio&logoColor=white) Visual Studio
 - ![VSCode](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white) VS Code
