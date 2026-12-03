@@ -65,7 +65,7 @@ Un escape game dans une station spatiale, fait à deux. J'ai fait les interactio
 
 ### [Larron](https://github.com/Terazix/larron)
 
-Un jeu mobile fait à une dizaine, où on joue un raton laveur voleur. J'ai travaillé sur l'IA des civils et des gardes.
+Un jeu mobile fait à une dizaine, où on joue un raton laveur voleur. J'ai travaillé sur l'IA des civils et des gardes. 🏆 Finaliste des [Rookie Awards 2026](https://www.therookies.co/contests/565/results), catégorie Mobile.
 
 **C# · Unity**
 
