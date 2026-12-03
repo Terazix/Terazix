@@ -112,7 +112,7 @@ Il y en a d'autres, avec des vidéos, sur [mon portfolio](https://terazix.github
 
 **Back-end & Logiciel**
 - ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) **Java**
-- ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) **Spring Boot**
+- ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) **Spring Boot** - En apprentissage
 - ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white) **Node.js / Express**
 
 **Front-end**
